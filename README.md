@@ -1,13 +1,11 @@
-# Parch Linux Plasma edition
+# Parch Linux XFCE edition
 
 
 ## EN
 
-### What is Plasma Desktop?
+### What is XFCE Desktop?
 
-KDE Plasma is a feature-rich and highly customizable desktop environment that offers a modern and intuitive user experience. It is known for its flexibility, extensive customization options, and a wide range of applications and tools.
-
-![screenshot](./image/screenshot.png)
+XFCE is a lightweight and highly customizable desktop environment that offers a fast, stable, and visually appealing user experience. It is known for its low resource usage, extensive customization options, and wide range of applications and tools.
 
 ### Pre-Installed Applications
 
@@ -28,11 +26,9 @@ KDE Plasma is a feature-rich and highly customizable desktop environment that of
 
 <div dir="rtl">
 
-## میزکار پلاسما چیست؟
+## میزکار XFCE چیست؟
 
-کی‌دی‌ای پلاسما یک محیط دسکتاپ با ویژگی های غنی و بسیار قابل تنظیم است که تجربه کاربری مدرن و بصری را ارائه می دهد. این به دلیل انعطاف پذیری، گزینه های سفارشی سازی گسترده و طیف گسترده ای از برنامه ها و ابزارها شناخته شده است.
-
-![نماگرفت](./image/screenshot.png)
+XFCE یک محیط دسکتاپ سبک و بسیار قابل تنظیم است که تجربه کاربری سریع، پایدار و زیبا را ارائه می دهد. این به دلیل مصرف منابع پایین، گزینه های سفارشی سازی گسترده و طیف گسترده ای از برنامه ها و ابزارها شناخته شده است.
 
 ### برنامه های از پیش نصب شده
 
