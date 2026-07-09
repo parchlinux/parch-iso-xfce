@@ -1,45 +1,13 @@
 # Parch Linux XFCE edition
 
-
 ## EN
 
-### What is XFCE Desktop?
+Parch Linux XFCE edition is an Arch Linux based distribution featuring the XFCE desktop environment. It comes with the Arc-Dark theme, Papirus-Dark icons, and Vazirmatn fonts for a cohesive look. The ISO supports both BIOS and UEFI boot and includes the Calamares installer for system installation. It provides broad hardware support with filesystem drivers, networking and bluetooth utilities, and virtualization tools. The full XFCE desktop suite is preconfigured along with Parch Linux branding and custom tools.
 
-XFCE is a lightweight and highly customizable desktop environment that offers a fast, stable, and visually appealing user experience. It is known for its low resource usage, extensive customization options, and wide range of applications and tools.
-
-### Pre-Installed Applications
-
-| Name         | Usage     | Category |
-|--------------|-----------|------------|
-| Tokodon         | A client to Browse the fediverse.      | Social        |
-| Neochat      | A client to Browse the [Matrix].  | Social       |
-| PlasmaTube | A client to watch peertube and piped youtube | Movie & Music |
-| VLC | A Video Player written in QT | Movie & Music |
-| Elisa | A Simple and easy to use Music Player written in cpp and Kirigami | Movie & Music | 
-| Firefox | Fast, Private & Safe Web Browser | Web Browser |
-| MarkNote | Take notes in Markdown | Productivity |
-
-
-
-‌
-# Fa
+## FA
 
 <div dir="rtl">
 
-## میزکار XFCE چیست؟
-
-XFCE یک محیط دسکتاپ سبک و بسیار قابل تنظیم است که تجربه کاربری سریع، پایدار و زیبا را ارائه می دهد. این به دلیل مصرف منابع پایین، گزینه های سفارشی سازی گسترده و طیف گسترده ای از برنامه ها و ابزارها شناخته شده است.
-
-### برنامه های از پیش نصب شده
-
-| نام | استفاده | دسته بندی |
-|--------------|----------|------------|
-| Tokodon | کلاینتی برای مرور فدیورس. | اجتماعی |
-| neochat | کلاینتی برای مرور [ماتریس]. | اجتماعی |
-| plasmatube | کلاینتی برای تماشای peertube و piped youtube | فیلم و موسیقی |
-| VLC | یک پخش کننده ویدیو نوشته شده در cpp و qt| فیلم و موسیقی |
-| Elisa | یک پخش کننده موسیقی ساده و آسان برای استفاده که در CPP و Kirigami نوشته شده است. | فیلم و موسیقی |
-| FireFox | مرورگر وب سریع، خصوصی و ایمن | مرورگر وب |
-| MarkNote | یادداشت برداری در Markdown | بهره وری |
+پارچ لینوکس با میزکار XFCE یک توزیع مبتنی بر آرچ لینوکس است که از محیط دسکتاپ XFCE بهره می‌برد. این توزیع با پوستهٔ Arc-Dark، آیکون‌های Papirus-Dark و فونت وزیرمتن برای ظاهری هماهنگ پیکربندی شده است. ایزو در دو حالت بوت BIOS و UEFI در دسترس بوده و نصاب کالامارس برای نصب سیستم همراه آن ارائه می‌شود. پشتیبانی گسترده از سخت‌افزار شامل درایورهای سیستم‌فایل، ابزارهای شبکه و بلوتوث و ابزارهای مجازی‌سازی در آن گنجانده شده است. مجموعهٔ کامل میزکار XFCE به همراه تم و ابزارهای اختصاصی پارچ لینوکس به صورت پیش‌فرض در این توزیع فراهم شده است.
 
 </div>
